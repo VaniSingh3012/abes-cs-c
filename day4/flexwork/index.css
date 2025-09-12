@@ -12,6 +12,9 @@
     height: 250px;
     background-color: aqua;
 }
+.box:hover{
+    cursor: pointer;
+}
 .box:nth-child(1)
 {
     background-color: rgb(160, 230, 206);
@@ -49,4 +52,13 @@
 img{
     height:99%;
     width: 100%;
+}
+.box:nth-child(1)>div,
+.box:nth-child(3)>div{
+    width: 200%;
+    height: 50%;}
+.box:nth-child(2)>div,
+.box:nth-child(4)>div{
+    width: 200%;
+    height: 50%;
 }
